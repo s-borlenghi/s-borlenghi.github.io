@@ -1,6 +1,6 @@
 # Salvatore Borlenghi · Personal website
 
-Personal website of **Salvatore Borlenghi**, IT Project Analyst with a Software Developer background: requirements and process analysis, Python, Data Science and AI.
+Personal website of **Salvatore Borlenghi**, IT Project Analyst with a Software Developer background: Processes, Data & AI Solutions.
 
 **Live:** https://s-borlenghi.github.io/ (redirects to your language) · [Italiano](https://s-borlenghi.github.io/it/) · [English](https://s-borlenghi.github.io/en/)
 
@@ -12,7 +12,7 @@ My strength lies in working with data: database extractions and checks, analyses
 
 **Core skills:** Requirements & Process Analysis · Client & Stakeholder Relations · Data Analysis & SQL · API Integrations · Python & Data Science · Artificial Intelligence
 
-**Stack:** Python · SQL · Pandas · PyTorch · FastAPI · Node.js · React · JavaScript · Docker · Git
+**Stack:** Python · SQL · Pandas · PyTorch · FastAPI · Node.js · React · JavaScript · Docker · Git · GitHub
 
 ## Page sections
 
